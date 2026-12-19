@@ -1,13 +1,13 @@
-#!/usr/local/bin/python3.11
+#!/usr/bin/env python3
 #
 # Copyright (c) 2026, k896951
 # All rights reserved.
 # See must LICENSE file.
 #
 # Note:
-#   Ubuntu/Debian では /usr/bin/env python が有効だが、
-#   FreeBSD (pkg/ports) では python コマンドが提供されないため失敗する。
-#   Apache piped logger は PATH が空に近いので、絶対パス指定が必須。
+#   FreeBSD Ports の shebangfix により、選択された Python の
+#   インタープリタの絶対パスに置換される。
+#   Apache piped logger からの実行時は PATH に依存させない。
 
 import sys
 import asyncio
