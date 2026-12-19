@@ -22,11 +22,10 @@ import http
 import logging
 import logging.handlers
 import websockets
-import websockets.http
 from websockets.exceptions import ConnectionClosedOK, ConnectionClosedError, ProtocolError
 
 DAEMONNAME  = "petitban"
-VERSION     = "1.3.4"
+VERSION     = "1.3.5"
 LAST_ADD_IP = None
 
 config = configparser.ConfigParser()
